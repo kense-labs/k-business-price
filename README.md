@@ -1,6 +1,6 @@
 # k-business-price
 
-K1886 · 分级计价 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1886 · 分级计价 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 两级累进阶梯计价引擎，按首档上限精确拆分首档与超档用量计算总价，拒绝负用量或非法档位配置。
 
@@ -11,7 +11,7 @@ K1886 · 分级计价 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import business_price;`：
 
 ```sh
-k add kense-labs/k-business-price --version "^0.1.0"
+k add kense-labs/k-business-price --version "^0.1.1"
 k lock
 k audit
 ```
