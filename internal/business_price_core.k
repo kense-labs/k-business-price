@@ -1,4 +1,4 @@
-namespace core;
+namespace business_price_core;
 
 import std;
 
