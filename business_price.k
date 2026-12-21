@@ -11,12 +11,12 @@ struct TierQuote {
     total_cost: i64  = 0,
 }
 
-fn price_diagnostic(rc: i64) -> const u8[:] {
+inline fn price_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     return "invalid_tier_pricing_params";
 }
 
-fn calculate_tier(qty: i64, cap1: i64, p1: i64, p2: i64) -> TierQuote {
+inline fn calculate_tier(qty: i64, cap1: i64, p1: i64, p2: i64) -> TierQuote {
     if qty < 0 || cap1 <= 0 || p1 < 0 || p2 < 0 {
         return TierQuote { ok: false, rc: 1, .. };
     }
